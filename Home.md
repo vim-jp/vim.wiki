@@ -16,7 +16,7 @@ CIの結果は以下で確認できます。
 
 This repository is a temporal fork from [vim/vim](https://github.com/vim/vim).
 
-The purpose of forking is execuing CI.
+The purpose of forking is executing CI.
 
 You can access CI results at below.
 
