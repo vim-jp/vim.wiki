@@ -8,7 +8,7 @@ CIの結果は以下で確認できます。
 *   [Appveyor](https://ci.appveyor.com/project/koron/vim) (organizationの下にぶら下げられないみたい)
 
 [簡単なスクリプト](https://gist.github.com/koron/1c050af4331d7efe4ddc)を用いて、定期的に vim/vim の master の内容を master+ci ブランチに反映させています。
-スクリプトの改良については @koron にまでお知らせください。
+スクリプトの改良については [vim-jp/issues](https://github.com/vim-jp/issues/issues) にまでお知らせください。
 
 ---
 
@@ -24,4 +24,4 @@ You can access CI results at below.
 *   [Appveyor](https://ci.appveyor.com/project/koron/vim)
 
 We are using [a simple script](https://gist.github.com/koron/1c050af4331d7efe4ddc) to mirror changes from master branch of vim/vim to master+ci of vim-jp/vim.
-If you have any idea to improve that script, please notify it to @koron.
+If you have any idea to improve that script, please notify it to [vim-jp/issues](https://github.com/vim-jp/issues/issues).
