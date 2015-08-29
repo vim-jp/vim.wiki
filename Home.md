@@ -9,3 +9,19 @@ CIの結果は以下で確認できます。
 
 [簡単なスクリプト](https://gist.github.com/koron/1c050af4331d7efe4ddc)を用いて、定期的に vim/vim の master の内容を master+ci ブランチに反映させています。
 スクリプトの改良については @koron にまでお知らせください。
+
+---
+
+##### English
+
+This repository is a temporal fork from [vim/vim](https://github.com/vim/vim).
+
+The purpose of forking is execuing CI.
+
+You can access CI results at below.
+
+*   [Travis-CI](https://travis-ci.org/vim-jp/vim)
+*   [Appveyor](https://ci.appveyor.com/project/koron/vim)
+
+We are using [a simple script](https://gist.github.com/koron/1c050af4331d7efe4ddc) to mirror changes from master branch of vim/vim to master+ci of vim-jp/vim.
+If you have any idea to improve that script, please notify it to @koron.
