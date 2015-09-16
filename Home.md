@@ -7,7 +7,7 @@
 CIの結果は以下で確認できます。
 
 *   [Travis-CI](https://travis-ci.org/vim-jp/vim)
-*   [Appveyor](https://ci.appveyor.com/project/koron/vim) (organizationの下にぶら下げられないみたい)
+*   [Appveyor](https://ci.appveyor.com/project/koron/vim) ~~(organizationの下にぶら下げられないみたい)~~
 
 [簡単なスクリプト](https://gist.github.com/koron/1c050af4331d7efe4ddc)を用いて、定期的に vim/vim の master の内容を master+ci ブランチに反映させています。
 スクリプトの改良については [vim-jp/issues](https://github.com/vim-jp/issues/issues) にまでお知らせください。
