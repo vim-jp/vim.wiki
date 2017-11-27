@@ -1,6 +1,13 @@
+このレポジトリは vim-jp メンバーが協力してパッチを作成するためのワークスペースとして vim/vim をフォークしました。
+お題に対して project を作成し、協力してパッチを作成して PR するような運用を想定しています。
+みんななかよく遊びましょう。
+
+### 古い説明 (2017/11/27 以前)
+
 [![Build Status](https://travis-ci.org/vim-jp/vim.svg?branch=master%2Bci)](https://travis-ci.org/vim-jp/vim)
 
-このレポジトリは [vim/vim](https://github.com/vim/vim) の一時的なフォークです。
+このレポジトリは vim-jp メンバーが協力してパッチを作成するための [vim/vim](https://github.com/vim/vim) のフォークです。
+vim-jp 
 
 フォークの目的は CI を実行することです。
 
