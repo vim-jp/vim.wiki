@@ -6,8 +6,7 @@
 
 [![Build Status](https://travis-ci.org/vim-jp/vim.svg?branch=master%2Bci)](https://travis-ci.org/vim-jp/vim)
 
-このレポジトリは vim-jp メンバーが協力してパッチを作成するための [vim/vim](https://github.com/vim/vim) のフォークです。
-vim-jp 
+このレポジトリは [vim/vim](https://github.com/vim/vim) の一時的なフォークです。
 
 フォークの目的は CI を実行することです。
 
